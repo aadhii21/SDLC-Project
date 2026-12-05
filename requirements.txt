@@ -3,20 +3,32 @@ pydantic-settings==2.15.0
 python-dotenv==1.2.3
 httpx==0.28.1
 
-# Figma job service (plugin polls this over HTTP -- see integrations/figma/)
+# Web platform API
 fastapi==0.141.1
 uvicorn==0.52.4
+python-multipart==0.0.32
 
-# Slack
-slack_bolt==1.30.0
-slack_sdk==3.44.1
+# Persistence (PostgreSQL system of record + migrations)
+SQLAlchemy==2.1.6
+alembic==1.20.1
+psycopg[binary]==3.3.9
+psycopg-pool==3.3.3
 
-# LLM agents
+# LLM agents (provider abstraction in ai_agents/llm/)
 openai-agents==0.22.2
 
-# RAG / vector store
+# Embeddings + vector index (knowledge retrieval; optional at runtime)
 langchain-core==1.6.3
 langchain-openai==1.6.2
-langchain-qdrant==1.1.0
-langchain-text-splitters==1.1.2
 qdrant-client==1.19.0
+
+# Workflow orchestration + durable checkpoints
+langgraph==1.2.18
+langgraph-checkpoint-postgres==3.2.1
+
+# Figma MCP client (official Figma MCP server)
+mcp==2.3.0
+
+# Tests
+pytest==9.2.0
+pytest-asyncio==1.5.0

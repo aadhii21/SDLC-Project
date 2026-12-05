@@ -9,7 +9,7 @@ MAX_ATTEMPTS = 3
 RETRY_BACKOFF_SECONDS = 1.5
 
 
-async def _jira_request(method: str, path: str, payload: dict = None, params: dict = None):
+async def _jira_request(method: str, path: str, payload: dict | None = None, params: dict | None = None):
 
     url = f"{settings.jira_base_url}{path}"
 
@@ -69,5 +69,5 @@ async def jira_put(path: str, payload: dict):
     return await _jira_request("PUT", path, payload)
 
 
-async def jira_get(path: str, params: dict = None):
+async def jira_get(path: str, params: dict | None = None):
     return await _jira_request("GET", path, params=params)

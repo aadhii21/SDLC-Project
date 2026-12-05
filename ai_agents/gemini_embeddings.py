@@ -20,7 +20,7 @@ from config.settings import settings
 from ai_agents.gemini_model import GEMINI_BASE_URL
 
 GEMINI_EMBEDDING_MODEL = "gemini-embedding-001"
-GEMINI_EMBEDDING_DIM = 3072
+GEMINI_EMBEDDING_DIM = 3072#the number of numerical values (dimensions) in each embedding vector produced/stored for your Gemini embedding model.
 
 _embeddings: OpenAIEmbeddings | None = None
 

@@ -11,7 +11,7 @@
 # ============================================================
 
 # Local virtual environment.
-.venv/
+.venv
 venv/
 env/
 
@@ -45,7 +45,6 @@ __pycache__/
 # Node (Figma plugin build tooling)
 # ============================================================
 
-integrations/figma/plugin/node_modules/
 
 
 # ============================================================
@@ -76,3 +75,11 @@ generated_projects/*
 
 # Keep the directory itself in Git.
 !generated_projects/.gitkeep
+# Web platform
+web/node_modules
+web/dist/
+data/
+.ruff_cache/
+.venv 2/
+.git 2/
+.venv
